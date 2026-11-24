@@ -1,0 +1,21 @@
+**English**
+- [Home](Home)
+- [Getting started](Getting-Started)
+- [Player traps](Player-Traps)
+- [GM traps](GM-Traps)
+- [Sprung traps](Sprung-Traps)
+- [DCs and poisons](DCs-and-Poisons)
+- [Settings](Settings)
+- [FAQ](FAQ)
+- [Macros & API](Macros-and-API)
+
+**한국어**
+- [안내](한국어-안내)
+- [시작하기](시작하기)
+- [플레이어 함정](플레이어-함정)
+- [GM 함정](GM-함정)
+- [함정 발동](함정-발동)
+- [DC와 독](DC와-독)
+- [설정](설정)
+- [자주 묻는 질문](자주-묻는-질문)
+- [매크로와 API](매크로와-API)
